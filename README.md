@@ -9,6 +9,7 @@ Most of my open-source work is making component libraries behave in Persian and 
 
 ### Open source
 
+- [![Pull request status](https://img.shields.io/github/pulls/detail/state/react-hook-form/react-hook-form/14289?label=&style=flat-square)](https://github.com/react-hook-form/react-hook-form/pull/14289) [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form/pull/14289): DevTools toggle no longer follows the pointer after a right-click
 - [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/113?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/113) [persianlabs/ui](https://github.com/persianlabs/ui/pull/113): Persian slugs keep ئ and ء, so common words are no longer misspelled
 - [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/114?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/114) [persianlabs/ui](https://github.com/persianlabs/ui/pull/114): Iranian mobile numbers pasted with hidden characters are read correctly
 - [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/115?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/115) [persianlabs/ui](https://github.com/persianlabs/ui/pull/115): Numbers written with the Persian decimal separator convert to words
