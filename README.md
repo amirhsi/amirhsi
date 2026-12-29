@@ -3,7 +3,7 @@
   <img alt="Amir Hosseini, front-end engineer. Interfaces for both directions." src="./assets/banner-light.svg" width="100%">
 </picture>
 
-I'm a front-end engineer in Tehran, working with React and TypeScript.
+I'm a front-end engineer working with React and TypeScript.
 
 Most of my open-source work is making component libraries behave in Persian and in right-to-left layouts: date pickers, number parsing and locale texts.
 
