@@ -1,6 +1,6 @@
 <img src="./assets/banner.png" alt="Amir Hosseini, front-end engineer" width="100%">
 
-## Front-end engineer for Persian and right-to-left interfaces
+## Front-end engineer
 
 I build React, React native and TypeScript interfaces<br>
 I also fix those problems at the source, in the component libraries other teams build on.
