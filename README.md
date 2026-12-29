@@ -1,30 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Amir Hosseini, front-end engineer. Interfaces for both directions." src="./assets/banner-light.svg" width="100%">
-</picture>
+<img src="./assets/banner.png" alt="Amir Hosseini, front-end engineer" width="100%">
 
-I'm a front-end engineer working with React and TypeScript.
+## Front-end engineer for Persian and right-to-left interfaces
 
-Most of my open-source work is making component libraries behave in Persian and in right-to-left layouts: date pickers, number parsing and locale texts.
+I build React and TypeScript interfaces that read correctly in Persian and in right-to-left layouts.<br>
+I also fix those problems at the source, in the component libraries other teams build on.
 
-### Open source
+### Focus
 
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/react-hook-form/react-hook-form/14289?label=&style=flat-square)](https://github.com/react-hook-form/react-hook-form/pull/14289) [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form/pull/14289): DevTools toggle no longer follows the pointer after a right-click
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/113?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/113) [persianlabs/ui](https://github.com/persianlabs/ui/pull/113): Persian slugs keep ئ and ء, so common words are no longer misspelled
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/114?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/114) [persianlabs/ui](https://github.com/persianlabs/ui/pull/114): Iranian mobile numbers pasted with hidden characters are read correctly
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/persianlabs/ui/115?label=&style=flat-square)](https://github.com/persianlabs/ui/pull/115) [persianlabs/ui](https://github.com/persianlabs/ui/pull/115): Numbers written with the Persian decimal separator convert to words
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/ghhrmnzdh/tower/5?label=&style=flat-square)](https://github.com/ghhrmnzdh/tower/pull/5) [ghhrmnzdh/tower](https://github.com/ghhrmnzdh/tower/pull/5): Added Codex as a second agent source next to Claude Code
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/ant-design/ant-design/60441?label=&style=flat-square)](https://github.com/ant-design/ant-design/pull/60441) [ant-design/ant-design](https://github.com/ant-design/ant-design/pull/60441): Corrected wrong and misspelled Persian texts
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/mui/mui-x/24710?label=&style=flat-square)](https://github.com/mui/mui-x/pull/24710) [mui/mui-x](https://github.com/mui/mui-x/pull/24710): Completed the Persian locale of the Scheduler
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/chakra-ui/chakra-ui/11183?label=&style=flat-square)](https://github.com/chakra-ui/chakra-ui/pull/11183) [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui/pull/11183): Date picker chevron no longer covers the text in RTL
-- [![Pull request status](https://img.shields.io/github/pulls/detail/state/gpbl/react-day-picker/3077?label=&style=flat-square)](https://github.com/gpbl/react-day-picker/pull/3077) [gpbl/react-day-picker](https://github.com/gpbl/react-day-picker/pull/3077): Date attributes stay machine-readable in Persian and other numerals
+- **Right-to-left UI:** component layout, date pickers and form controls
+- **Persian text and numbers:** numerals, decimal separators, slugs and hidden characters
+- **Localization:** complete, natural Persian texts for component libraries
+- **Stack:** React, TypeScript, Next.js, Tailwind CSS
+
+### Selected open-source work
+
+| Project | Stars | Contribution | Status |
+| :-- | --: | :-- | :-- |
+| [React Hook Form](https://github.com/react-hook-form/react-hook-form) | 45k | DevTools toggle no longer follows the pointer after a right-click | [Merged](https://github.com/react-hook-form/react-hook-form/pull/14289) |
+| [Persian Labs UI](https://github.com/persianlabs/ui) | 149 | Correct Persian [slugs](https://github.com/persianlabs/ui/pull/113), [mobile numbers](https://github.com/persianlabs/ui/pull/114) and [decimals](https://github.com/persianlabs/ui/pull/115) | 3 merged |
+| [Tower](https://github.com/ghhrmnzdh/tower) | 45 | Codex as a second agent source next to Claude Code | [Merged](https://github.com/ghhrmnzdh/tower/pull/5) |
+| [Ant Design](https://github.com/ant-design/ant-design) | 101k | Corrected wrong and misspelled Persian texts | [In review](https://github.com/ant-design/ant-design/pull/60441) |
+| [Chakra UI](https://github.com/chakra-ui/chakra-ui) | 40.8k | Date picker chevron no longer covers the text in RTL | [In review](https://github.com/chakra-ui/chakra-ui/pull/11183) |
+| [React DayPicker](https://github.com/gpbl/react-day-picker) | 7k | Date attributes stay machine-readable with Persian numerals | [In review](https://github.com/gpbl/react-day-picker/pull/3077) |
 
 [All my pull requests](https://github.com/search?q=author%3Aamirhsi+is%3Apublic&type=pullrequests)
 
-### Tools
-
-TypeScript, React, Next.js, Tailwind CSS
-
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/ahosseinii/)
+[LinkedIn](https://www.linkedin.com/in/ahosseinii/) · [amirhsii98@gmail.com](mailto:amirhsii98@gmail.com)
