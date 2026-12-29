@@ -2,7 +2,7 @@
 
 ## Front-end engineer for Persian and right-to-left interfaces
 
-I build React and TypeScript interfaces that read correctly in Persian and in right-to-left layouts.<br>
+I build React, React native and TypeScript interfaces<br>
 I also fix those problems at the source, in the component libraries other teams build on.
 
 ### Focus
