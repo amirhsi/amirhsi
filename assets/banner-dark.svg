@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-labelledby="t d">
+  <title id="t">Amir Hosseini, front-end engineer</title>
+  <desc id="d">The same date field drawn twice: left-to-right in English and mirrored right-to-left in Persian.</desc>
+  <rect x=".5" y=".5" width="879" height="239" rx="12" fill="#0d1117" stroke="#3d444d"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="40" y="108" font-size="46" font-weight="700" letter-spacing="-1" fill="#f0f6fc">Amir Hosseini</text>
+    <text x="40" y="146" font-size="22" fill="#9198a1">Front-end engineer</text>
+    <text x="40" y="176" font-size="22" fill="#4fd1c5">Interfaces for both directions</text>
+  </g>
+  <g fill="#151b23" stroke="#3d444d">
+    <rect x="520" y="48" width="320" height="64" rx="10"/>
+    <rect x="520" y="128" width="320" height="64" rx="10" stroke="#4fd1c5" stroke-width="2"/>
+  </g>
+  <text x="544" y="88" font-size="22" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" fill="#f0f6fc">December 2026</text>
+  <path d="M800 76l8 8 8-8" fill="none" stroke="#9198a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="816" y="168" font-size="22" font-family="Vazirmatn, 'SF Arabic', 'Geeza Pro', 'Segoe UI', 'Noto Sans Arabic', Tahoma, sans-serif" fill="#f0f6fc" direction="rtl" text-anchor="start">دی ۱۴۰۵</text>
+  <path d="M544 156l8 8 8-8" fill="none" stroke="#4fd1c5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
